@@ -52,7 +52,7 @@ Confirm every date and rule on the official page. Schemes change each year.
 | MSc | [Commonwealth Scholarships](https://cscuk.fcdo.gov.uk/) (UK) | Scores development impact in your home country |
 | MSc | [Erasmus Mundus Joint Masters](https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en) (Europe) | Each master's has its own deadline. Several are in AI and language technology. |
 | MSc | [DAAD](https://www.daad.de/en/) (Germany) | Several schemes. Deadlines vary by course. |
-| MSc | [African Master's in Machine Intelligence](https://aimsammi.org/) (AIMS) | A fully funded one-year master's in Africa |
+| MSc | [African Master's in Machine Intelligence](https://aims.ac.za/) (AIMS) | A fully funded one-year master's in Africa |
 | MSc | [Mastercard Foundation Scholars](https://mastercardfdn.org/) | Run through partner universities. Apply to the university. |
 | MSc and PhD | [MBZUAI](https://mbzuai.ac.ae/) (UAE) | Fully funded. Has an NLP department. |
 | MSc and PhD | [KAUST](https://www.kaust.edu.sa/) (Saudi Arabia) | Fully funded |
