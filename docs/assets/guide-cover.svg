@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-label="The Northern Star AI Guide">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1130"/>
+      <stop offset="0.55" stop-color="#121d4d"/>
+      <stop offset="1" stop-color="#0c2742"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <style>
+      text { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="600" fill="url(#bg)"/>
+  <rect width="1200" height="600" fill="url(#glow)"/>
+  <rect x="14" y="14" width="1172" height="572" rx="18" fill="none" stroke="#2dd4bf" stroke-opacity="0.30" stroke-width="2"/>
+
+  <!-- star motif (right) -->
+  <path d="M990 150 L1016 264 L1130 290 L1016 316 L990 430 L964 316 L850 290 L964 264 Z" fill="url(#accent)"/>
+  <g fill="#5eead4">
+    <circle cx="880" cy="140" r="4"/>
+    <circle cx="1110" cy="170" r="3"/>
+    <circle cx="1090" cy="440" r="4"/>
+    <circle cx="900" cy="470" r="3"/>
+    <circle cx="820" cy="380" r="2.5"/>
+  </g>
+
+  <text x="80" y="132" fill="#5eead4" font-size="20" font-weight="600" letter-spacing="4">A ONE-YEAR MENTORSHIP IN AI AND NLP</text>
+
+  <text x="78" y="248" fill="#ffffff" font-size="82" font-weight="800" letter-spacing="-1">The Northern</text>
+  <text x="78" y="338" font-size="82" font-weight="800" letter-spacing="-1"><tspan fill="url(#accent)">Star</tspan><tspan fill="#ffffff"> AI Guide</tspan></text>
+
+  <text x="80" y="404" fill="#c7d2fe" font-size="27" font-weight="400">What you study, build, write and hand in,</text>
+  <text x="80" y="440" fill="#c7d2fe" font-size="27" font-weight="400">week by week, for twelve months.</text>
+
+  <rect x="82" y="486" width="64" height="4" rx="2" fill="url(#accent)"/>
+  <text x="80" y="536" fill="#94a3b8" font-size="24" font-weight="400">Free. Online. For first-class graduates.</text>
+</svg>
