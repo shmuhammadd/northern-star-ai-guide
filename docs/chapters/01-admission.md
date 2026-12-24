@@ -29,6 +29,8 @@ Six DataCamp courses, about four hours each on paper. A beginner needs 40 to 50 
 
 If we have a DataCamp classroom for your intake, we invite you by email and the courses cost you nothing. Send us your six statements of accomplishment when you finish.
 
+These six are the first courses of the DataCamp track you finish in [month 1](./04-learning-to-learn.md), so the hours carry over. The rest of that track takes about 66 hours, in four weeks.
+
 ### The free route
 
 If you have no DataCamp access, take these instead. They cover the same ground.

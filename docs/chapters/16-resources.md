@@ -10,6 +10,20 @@ Every resource the guide names, in one place. Everything marked free can be used
 | Resource | Cost | Used in |
 |---|---|---|
 | [DataCamp](https://www.datacamp.com/): the six prerequisite courses | Free if we invite you to a classroom | [Chapter 1](./01-admission.md) |
+
+## Phase 0 and Phase 1 courses
+
+| Resource | Cost | Used in |
+|---|---|---|
+| [Associate Data Scientist in Python](https://www.datacamp.com/tracks/associate-data-scientist-in-python), DataCamp, about 90 hours | Free in our classroom | Weeks 1–4 |
+| [Introduction to Git](https://www.datacamp.com/courses/introduction-to-git), [Intermediate Git](https://www.datacamp.com/courses/intermediate-git) and [Introduction to GitHub Concepts](https://www.datacamp.com/courses/introduction-to-github-concepts), DataCamp, 2 hours each | Free in our classroom | Weeks 1–2 |
+| [Basic writing and formatting syntax](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax), GitHub | Free | Markdown, week 1 |
+| Seven DataCamp courses, from Software Engineering Principles to Introduction to Testing | Free in our classroom | Weeks 5–11. [Chapter 6](./06-foundations.md) gives the list. |
+| Two guided projects from [Machine Learning Fundamentals in Python](https://www.datacamp.com/tracks/machine-learning-fundamentals-with-python), DataCamp | Free in our classroom | Weeks 8 and 10 |
+| *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow*, Aurélien Géron, third edition | Book. Free [notebooks](https://github.com/ageron/handson-ml3). | Weeks 5–11, Part I |
+| *Machine Learning with PyTorch and Scikit-Learn*, Raschka, Liu and Mirjalili, Packt, 2022 | Book. Free [code](https://github.com/rasbt/machine-learning-book). | Weeks 5–11, chapters 1–10 |
+| [Our video series on *Machine Learning with PyTorch and Scikit-Learn*](https://www.youtube.com/playlist?list=PLr3-oFRsHRaZwmVUPMvnDUZV-j2zaK5zU), YouTube | Free | After each chapter |
+| [*Hands-On Machine Learning* book club](https://www.youtube.com/watch?v=7L9TDYBgkso&list=PLmp4AHm0u1g1oKSYSrzVceORO9swZ4QzO), YouTube | Free | After each chapter |
 | [Kaggle Learn](https://www.kaggle.com/learn): Python, Pandas, Intro to Machine Learning | Free | Chapter 1, free route |
 | [CS50P](https://cs50.harvard.edu/python/), Harvard | Free | Chapter 1, free route |
 | [Khan Academy statistics and probability](https://www.khanacademy.org/math/statistics-probability) | Free | Chapter 1, free route |
@@ -20,12 +34,12 @@ Every resource the guide names, in one place. Everything marked free can be used
 | Resource | Cost | Used in |
 |---|---|---|
 | [Learning How to Learn](https://www.coursera.org/learn/learning-how-to-learn), Oakley and Sejnowski | Free to audit | Weeks 1–2 |
-| *A Mind for Numbers*, Barbara Oakley | Book | Weeks 1–2 |
-| *Atomic Habits*, James Clear | Book. Free articles at [jamesclear.com](https://jamesclear.com/articles). | Weeks 3–4 |
-| *Deep Work*, Cal Newport | Book. Free essays at [calnewport.com](https://calnewport.com/blog/). | Weeks 5–6 |
-| *Talent Is Never Enough*, John Maxwell | Book | Weeks 7–8 |
-| *Mindset*, Carol Dweck | Book. Free TED talk. | Weeks 9–10 |
-| *So Good They Can't Ignore You*, Cal Newport | Book | Weeks 11–12 |
+| *A Mind for Numbers*, Barbara Oakley | Book | Weeks 1–2, instead of the course |
+| *Atomic Habits*, James Clear | Book. Free articles at [jamesclear.com](https://jamesclear.com/articles). | Week 3 |
+| *Deep Work*, Cal Newport | Book. Free essays at [calnewport.com](https://calnewport.com/blog/). | Week 4 |
+| *Talent Is Never Enough*, John Maxwell | Book | Weeks 5–6 |
+| *Mindset*, Carol Dweck | Book. Free TED talk. | Weeks 7–8 |
+| *So Good They Can't Ignore You*, Cal Newport | Book | Weeks 9–10 |
 | ["You and Your Research"](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html), Richard Hamming | Free | Week 9 |
 | *Co-Intelligence*, Ethan Mollick | Book | [Chapter 5](./05-using-ai.md) |
 
@@ -35,6 +49,7 @@ Every resource the guide names, in one place. Everything marked free can be used
 |---|---|---|
 | [The Missing Semester](https://missing.csail.mit.edu/), MIT | Free | Shell, Git, editors |
 | [GitHub](https://github.com/) | Free | Code, logs, website |
+| [Medium](https://medium.com/) | Free | Posts on what you learn |
 | [Google Colab](https://colab.research.google.com/) | Free tier | GPU notebooks |
 | [Kaggle Notebooks](https://www.kaggle.com/code) | Free | GPU notebooks with a weekly quota |
 | [Overleaf](https://www.overleaf.com/) | Free tier | Papers and reports in LaTeX |

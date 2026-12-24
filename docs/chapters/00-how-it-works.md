@@ -21,19 +21,19 @@ Three kinds of work run side by side all year.
 
 | Phase | Weeks | What you do | What you hand in |
 |---|---|---|---|
-| 0. Learning how to learn | 1–4 | Set up your tools. Take the Learning How to Learn course. Start the reading plan. | Accounts, first logs, first book note |
-| 1. Foundations | 5–12 | Linear algebra, probability, gradient descent, evaluation, testing | Three algorithms from scratch and one dataset analysis |
+| 0. Groundwork | 1–4 | The DataCamp Associate Data Scientist in Python track. Git and GitHub. Learning How to Learn, *Atomic Habits* and *Deep Work*. | The track statement, three Git course statements, two Medium posts, three book notes |
+| 1. Foundations and machine learning | 5–12 | Linear algebra, probability, gradient descent, evaluation, testing. Seven DataCamp courses. The classical chapters of *Hands-On Machine Learning* and *Machine Learning with PyTorch and Scikit-Learn*. | Three algorithms from scratch, one dataset analysis, two guided projects, seven Medium posts |
 | 2. Deep learning | 13–24 | Backpropagation, PyTorch, attention, transformers | A small GPT and one reproduced result |
 | 3. The NLP core | 25–36 | Twelve NLP topics with a lab each week | A phase project, a four-page report and an annotated dataset |
 | 4. Capstone | 37–48 | One NLP project, alone or in a pair | A submitted paper, a recorded talk and your application pack |
 
-Each phase ends with a [gate](./03-gates-and-portfolio.md). You pass the gate to enter the next phase.
+Phase 0 ends with a completion check. Only students who finish everything in it, the DataCamp track first, move on to Phase 1. Phases 1 to 4 each end with a [gate](./03-gates-and-portfolio.md). You pass the gate to enter the next phase.
 
-The [reading plan](./04-learning-to-learn.md) of six books starts in week 1 and runs to week 12, across Phases 0 and 1. The [application calendar](./14-applications.md) starts in month 1 and runs all year.
+The [reading plan](./04-learning-to-learn.md) of six books starts in week 1 and runs to week 10, across Phases 0 and 1. The [application calendar](./14-applications.md) starts in month 1 and runs all year.
 
 ## What we ask of you
 
-**Twelve hours a week.** Plan them at the start of each week. Most students do two hours on four weekdays and four hours at the weekend.
+**Twelve hours a week.** Month 1 asks for about 25, because you finish a 90-hour DataCamp track in it. [Chapter 4](./04-learning-to-learn.md) shows the sum. Phase 1 asks for about 18. Plan your hours at the start of each week. Most students do two hours on four weekdays and four hours at the weekend.
 
 **A weekly log.** Every Friday you push a short log to your GitHub repository: hours studied, what you finished, what blocked you. [Chapter 2](./02-weekly-rhythm.md) gives the format.
 

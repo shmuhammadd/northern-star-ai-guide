@@ -14,7 +14,7 @@ The student chapters say what students do. This page says what running a cohort 
 | The start date | The [application calendar](./chapters/14-applications.md) assumes month 9 falls in October |
 | The day and time of the weekend meeting | Poll the admitted students, then never move it |
 | The two evenings for mentor replies in Discord | [Chapter 2](./chapters/02-weekly-rhythm.md) |
-| Whether you have a DataCamp classroom | [Chapter 1](./chapters/01-admission.md). Without one, send applicants down the free route. |
+| Whether you have a DataCamp classroom, with a seat for every student until week 12 | Admission, Phase 0 and Phase 1 all assign DataCamp courses. Without a classroom, use the free routes in [Chapter 1](./chapters/01-admission.md) and [Chapter 4](./chapters/04-learning-to-learn.md). |
 | The size of the cohort | Plan for one mentor per five students from month 5 |
 | The shared task or workshop the cohort aims at | Its deadline sets the dates of [Phase 4](./chapters/10-capstone.md) |
 
@@ -38,6 +38,12 @@ That is 7 to 8 hours a week for one mentor with 15 students. In months 7 to 12, 
 **Teach nothing new in the meeting.** The courses do that. Use the meeting for the five hardest questions of the week and for live review of real student work.
 
 **Keep check-ins in writing.** Book a call only for a student who is stuck or silent.
+
+## The Phase 0 completion check
+
+In week 4, check each student's repository against the list at the end of [Chapter 4](./chapters/04-learning-to-learn.md). A student who has not finished does not enter Phase 1. Post the result in the student's private thread before the first meeting of week 5.
+
+Watch the DataCamp progress figure in the Friday logs. A student below 40 percent at the end of week 2 needs a message that week, not at the check.
 
 ## Running a gate
 

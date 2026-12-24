@@ -15,7 +15,7 @@ hide_title: true
 
 ## What this is
 
-Northern Star in AI takes a small cohort of first-class graduates and prepares them for funded MSc and PhD places in AI. The programme runs online for 12 months and costs nothing. You give about 12 hours a week. We meet for two hours each weekend, and you do the rest alone and in a pod of three or four students.
+Northern Star in AI takes a small cohort of first-class graduates and prepares them for funded MSc and PhD places in AI. The programme runs online for 12 months and costs nothing. You give about 12 hours a week, and about 25 in the first month. We meet for two hours each weekend, and you do the rest alone and in a pod of three or four students.
 
 This guide is the reference for the whole year. It lists what you study, what you build, what you write and what you hand in. When you wonder what to do this week, the answer is here.
 
@@ -39,7 +39,7 @@ This guide is the reference for the whole year. It lists what you study, what yo
 | Your situation | Read |
 |---|---|
 | Thinking of applying | [1 Getting in](./chapters/01-admission.md), then [0 How the programme works](./chapters/00-how-it-works.md) |
-| Just admitted | [0 How the programme works](./chapters/00-how-it-works.md), [2 The weekly rhythm](./chapters/02-weekly-rhythm.md), [4 Learning how to learn](./chapters/04-learning-to-learn.md) |
+| Just admitted | [0 How the programme works](./chapters/00-how-it-works.md), [2 The weekly rhythm](./chapters/02-weekly-rhythm.md), [4 Phase 0: the first month](./chapters/04-learning-to-learn.md) |
 | In the middle of a phase | The chapter for that phase, then [15 The year, month by month](./chapters/15-calendar.md) |
 | A gate is two weeks away | [3 Gates and the portfolio](./chapters/03-gates-and-portfolio.md), [17 The portfolio checklist](./chapters/17-checklist.md) |
 | Applying for an MSc or PhD | [14 Applying for MSc and PhD](./chapters/14-applications.md) |
@@ -51,9 +51,9 @@ This guide is the reference for the whole year. It lists what you study, what yo
 1. [Getting in](./chapters/01-admission.md)
 2. [The weekly rhythm](./chapters/02-weekly-rhythm.md)
 3. [Gates and the portfolio](./chapters/03-gates-and-portfolio.md)
-4. [Learning how to learn](./chapters/04-learning-to-learn.md)
+4. [Phase 0: the first month](./chapters/04-learning-to-learn.md)
 5. [Using AI well](./chapters/05-using-ai.md)
-6. [Foundations](./chapters/06-foundations.md)
+6. [Foundations and machine learning](./chapters/06-foundations.md)
 7. [Deep learning](./chapters/07-deep-learning.md)
 8. [The NLP core](./chapters/08-nlp-core.md)
 9. [Reading papers](./chapters/09-reading-papers.md)

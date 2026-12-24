@@ -14,10 +14,14 @@ Copy this page into your repository as `CHECKLIST.md` and tick each box as you f
 
 ## Phase 0, weeks 1–4
 
-- [ ] Accounts on GitHub, Discord, Overleaf, Colab and Kaggle
+- [ ] Accounts on GitHub, Discord, Medium, Overleaf, Colab and Kaggle
 - [ ] Repository for the year, with `logs/` and `notes/`
-- [ ] Learning How to Learn finished
-- [ ] Book notes for *A Mind for Numbers* and *Atomic Habits*
+- [ ] Associate Data Scientist in Python track finished, statement in `notes/`
+- [ ] Introduction to Git, Intermediate Git and Introduction to GitHub Concepts finished
+- [ ] Learning How to Learn finished, or *A Mind for Numbers* read
+- [ ] Notes on it, on *Atomic Habits* and on *Deep Work*
+- [ ] Two Medium posts, linked from your logs
+- [ ] Four weekly logs, pushed with Git
 - [ ] AI session 1 exercise pushed
 - [ ] One hour of code every day, logged
 
@@ -27,7 +31,10 @@ Copy this page into your repository as `CHECKLIST.md` and tick each box as you f
 - [ ] Logistic regression from scratch, with a test
 - [ ] k-means from scratch, with a test
 - [ ] README that runs the tests in three commands
-- [ ] Two-page dataset analysis
+- [ ] Two-page dataset analysis, in its own repository
+- [ ] Seven Phase 1 DataCamp courses finished
+- [ ] Two DataCamp guided projects finished
+- [ ] Seven Medium posts on the two machine learning books
 - [ ] Six book notes in total
 - [ ] Half-page notes on Keshav and Hamming
 - [ ] Five-minute recorded presentation

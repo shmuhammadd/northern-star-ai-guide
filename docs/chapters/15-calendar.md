@@ -9,9 +9,9 @@ The whole programme on one page. A month here is four weeks, so the year is 48 w
 
 | Month | Weeks | Technical | Reading and writing | Career and people | Due |
 |---|---|---|---|---|---|
-| 1 | 1–4 | [Phase 0](./04-learning-to-learn.md): tools, shell and Git, one hour of code a day | *A Mind for Numbers*, *Atomic Habits*. Learning How to Learn. | Choose MSc or PhD. Request transcript. Check passport. | Two book notes |
-| 2 | 5–8 | [Phase 1](./06-foundations.md): Python, linear algebra, gradient descent, probability | *Deep Work*, *Talent Is Never Enough* | One-page goal statement | Linear and logistic regression from scratch |
-| 3 | 9–12 | Evaluation, trees, k-means, testing | *Mindset*, *So Good They Can't Ignore You*. Keshav and Hamming. | List of 20 programmes with deadlines | **Gate 1** |
+| 1 | 1–4 | [Phase 0](./04-learning-to-learn.md): DataCamp Associate Data Scientist in Python. Git, GitHub, Markdown. | Learning How to Learn or *A Mind for Numbers*. *Atomic Habits*, *Deep Work*. Two Medium posts. | Choose MSc or PhD. Request transcript. Check passport. | Track finished. **Completion check.** |
+| 2 | 5–8 | [Phase 1](./06-foundations.md): Python, linear algebra, gradient descent, probability. Four DataCamp courses. *Hands-On ML* chapters 1–5. Raschka chapters 1–4 and 9. | *Talent Is Never Enough*, *Mindset*. A Medium post each week. | One-page goal statement | Linear and logistic regression from scratch. First guided project. |
+| 3 | 9–12 | Evaluation, trees, k-means, testing. Three DataCamp courses. *Hands-On ML* chapters 6–9. Raschka chapters 5–8 and 10. | *So Good They Can't Ignore You*. Keshav and Hamming. A Medium post each week to week 11. | List of 20 programmes with deadlines | Second guided project. **Gate 1** |
 | 4 | 13–16 | [Phase 2](./07-deep-learning.md): backpropagation, PyTorch | [Papers 1–4](./09-reading-papers.md). *On Writing Well*. Writing in the Sciences. | English-medium letter. First five-minute talk. | Autodiff engine. Sentiment classifier. |
 | 5 | 17–20 | Language models, attention | Papers 5–8. Choose the paper to reproduce. | English test if needed. Start service role. | Neural language model. Self-attention. |
 | 6 | 21–24 | The transformer. Reproduction. | Papers 9–10. Learn LaTeX. | Start writing to supervisors | **Gate 2** |
@@ -57,7 +57,8 @@ Each meeting is two hours. Weeks 1 and 3 of every month are technical and week 2
 |---|---|
 | Any time | Written check-in with your mentor in your private thread |
 | From month 4 | A recorded five-minute talk in your pod channel |
-| Weeks 1 to 12 only | A book note every fortnight |
+| Weeks 1 to 10 only | A note on each book in the reading plan |
+| Weeks 1 to 11 only | Medium posts: two in month 1, then one a week |
 
 ## The four gates
 

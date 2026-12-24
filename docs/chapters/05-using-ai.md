@@ -53,7 +53,7 @@ Prompts like "write a function that..." or "write my introduction" hand the task
 | Entry project | No AI |
 | Tasks marked "from scratch" in Phases 1 and 2 | No AI. You are building the skill. |
 | All other code | AI allowed. You must explain any line when asked. |
-| Book notes and weekly logs | No AI |
+| Book notes, Medium posts and weekly logs | No AI |
 | Reports and papers | You write the draft. AI may critique it and check grammar. |
 | Statements of purpose and scholarship essays | You write every sentence. AI may critique only. |
 | References | You open and read every paper you cite |

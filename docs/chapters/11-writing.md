@@ -9,7 +9,7 @@ You write every week of the programme, starting in week 1. This chapter sets out
 
 | Months | You write | Who reads it |
 |---|---|---|
-| 1–3 | A weekly log. A one-page book note each fortnight. The two-page dataset analysis. | A pod mate cuts each book note by 10 percent and returns it |
+| 1–3 | A weekly log. A one-page note on each book. Two Medium posts in month 1, then one a week on the two machine learning books. The two-page dataset analysis. | A pod mate cuts each book note by 10 percent and returns it |
 | 4–6 | A half-page paper summary each week. The two-page reproduction report. | Your mentor edits one paragraph line by line in your monthly check-in |
 | 7–9 | The four-page phase report. Your statement of purpose. | Pod review, then mentor review |
 | 10–12 | Your capstone paper. Two reviews. One rebuttal. | A mock review round |

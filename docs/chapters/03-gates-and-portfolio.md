@@ -3,7 +3,7 @@ sidebar_position: 3
 title: "3. Gates and the portfolio"
 ---
 
-A gate is how you finish a phase. You show the work you built, and a mentor asks you about it for 15 minutes. There are four gates in the year, and no exams or grades.
+A gate is how you finish a phase. You show the work you built, and a mentor asks you about it for 15 minutes. There are four gates in the year, and no exams or grades. Phase 0 has no gate. It ends with the completion check in [Chapter 4](./04-learning-to-learn.md).
 
 ## The four gates
 
