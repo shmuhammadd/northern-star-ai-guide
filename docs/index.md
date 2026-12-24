@@ -15,7 +15,7 @@ hide_title: true
 
 ## What this is
 
-Northern Star in AI takes a small cohort of first-class graduates and prepares them for funded MSc and PhD places in AI. The programme runs online for 12 months and costs nothing. You give about 12 hours a week, and about 25 in the first month. We meet for two hours each weekend, and you do the rest alone and in a pod of three or four students.
+Northern Star in AI takes a small cohort of first-class graduates and prepares them for funded MSc and PhD places in AI. The programme runs online.
 
 This guide is the reference for the whole year. It lists what you study, what you build, what you write and what you hand in. When you wonder what to do this week, the answer is here.
 
