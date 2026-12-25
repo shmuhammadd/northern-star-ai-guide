@@ -72,7 +72,7 @@ An AI tool may check your grammar once you have written the draft. [Chapter 5](.
 
 ## Tools
 
-- **Overleaf** for papers and reports. Learn basic LaTeX in month 6, before the phase report.
+- **Overleaf** for papers and reports. You learn LaTeX in Phase 1 and write the dataset analysis in it. [Chapter 6](./06-foundations.md) gives the steps.
 - **The ACL template** for the phase report and the capstone paper. Get it from the [ACL style files](https://github.com/acl-org/acl-style-files).
 - **BibTeX** for references. Copy each entry from the ACL Anthology page of the paper, which gives the correct one.
 - **Google Docs** for statements of purpose, because comments and suggestions are easy to share.

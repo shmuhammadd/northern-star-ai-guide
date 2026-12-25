@@ -7,7 +7,7 @@ Phase 1 covers weeks 5 to 12. You arrive able to call `model.fit()`. You leave a
 
 The DataCamp track in Phase 0 taught you to use scikit-learn. This phase takes three of its algorithms apart. You write each one in NumPy from an empty file, and you learn the linear algebra, calculus and probability each one needs as you go.
 
-Alongside that work you take seven more DataCamp courses, read the classical machine learning chapters of two books, and post a summary of each week's chapters on Medium. Plan for about 18 hours a week.
+Alongside that work you take seven more DataCamp courses, read the classical machine learning chapters of two books, and post a summary of each week's chapters on Medium. You also learn LaTeX. Plan for about 18 hours a week.
 
 ## Week by week
 
@@ -70,6 +70,19 @@ Every Friday from week 5 to week 11, publish one post on that week's chapters fr
 | Short explanations | StatQuest with Josh Starmer, on YouTube |
 | Git and the shell | [The Missing Semester](https://missing.csail.mit.edu/) |
 
+## LaTeX
+
+Every paper and report you write from here on is typeset in LaTeX, and most MSc and PhD panels expect it. You learn it in this phase, on Overleaf, and use it for the dataset analysis.
+
+| Week | What you do |
+|---|---|
+| 6 | Work through [Learn LaTeX in 30 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes), Overleaf. Make a one-page document with a title, two sections and a list. |
+| 7 | Type the gradient of your linear regression loss as a numbered equation. Add one table of results. |
+| 8 | Add a figure and two references with BibTeX. Cite both in the text. |
+| 9–11 | Write the two-page dataset analysis in LaTeX. Push the `.tex` source and the PDF to its repository. |
+
+Use the Overleaf help pages on [tables](https://www.overleaf.com/learn/latex/Tables), [figures](https://www.overleaf.com/learn/latex/Inserting_Images) and [BibTeX](https://www.overleaf.com/learn/latex/Bibliography_management_with_bibtex) when you get stuck. In Phase 3 you move to the ACL template, and the commands are the same.
+
 ## The from-scratch rule
 
 Linear regression, logistic regression and k-means are marked "from scratch". For these three you use NumPy only, and no AI assistant.
@@ -109,7 +122,7 @@ Write two pages: the question, the data and how you cleaned it, the result with 
 
 - A repository with `MyLinearRegression`, `MyLogisticRegression` and `MyKMeans`, each with passing tests.
 - A README that lets a stranger run the tests in three commands.
-- The two-page dataset analysis.
+- The two-page dataset analysis, written in LaTeX, with its source.
 - Statements of accomplishment for the seven DataCamp courses and the two guided projects.
 - Seven Medium posts on the books, linked from your logs.
 - A five-minute recorded walk through one of the three algorithms.

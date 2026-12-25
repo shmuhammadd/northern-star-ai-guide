@@ -31,7 +31,7 @@ Copy this page into your repository as `CHECKLIST.md` and tick each box as you f
 - [ ] Logistic regression from scratch, with a test
 - [ ] k-means from scratch, with a test
 - [ ] README that runs the tests in three commands
-- [ ] Two-page dataset analysis, in its own repository
+- [ ] Two-page dataset analysis in LaTeX, source and PDF in its own repository
 - [ ] Seven Phase 1 DataCamp courses finished
 - [ ] Two DataCamp guided projects finished
 - [ ] Seven Medium posts on the two machine learning books

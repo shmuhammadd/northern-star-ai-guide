@@ -22,7 +22,7 @@ Three kinds of work run side by side all year.
 | Phase | Weeks | What you do | What you hand in |
 |---|---|---|---|
 | 0. Groundwork | 1–4 | The DataCamp Associate Data Scientist in Python track. Git and GitHub. Learning How to Learn, *Atomic Habits* and *Deep Work*. | The track statement, three Git course statements, two Medium posts, three book notes |
-| 1. Foundations and machine learning | 5–12 | Linear algebra, probability, gradient descent, evaluation, testing. Seven DataCamp courses. The classical chapters of *Hands-On Machine Learning* and *Machine Learning with PyTorch and Scikit-Learn*. | Three algorithms from scratch, one dataset analysis, two guided projects, seven Medium posts |
+| 1. Foundations and machine learning | 5–12 | Linear algebra, probability, gradient descent, evaluation, testing. Seven DataCamp courses. LaTeX. The classical chapters of *Hands-On Machine Learning* and *Machine Learning with PyTorch and Scikit-Learn*. | Three algorithms from scratch, one dataset analysis, two guided projects, seven Medium posts |
 | 2. Deep learning | 13–24 | Backpropagation, PyTorch, attention, transformers | A small GPT and one reproduced result |
 | 3. The NLP core | 25–36 | Twelve NLP topics with a lab each week | A phase project, a four-page report and an annotated dataset |
 | 4. Capstone | 37–48 | One NLP project, alone or in a pair | A submitted paper, a recorded talk and your application pack |

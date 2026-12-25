@@ -53,6 +53,7 @@ Every resource the guide names, in one place. Everything marked free can be used
 | [Google Colab](https://colab.research.google.com/) | Free tier | GPU notebooks |
 | [Kaggle Notebooks](https://www.kaggle.com/code) | Free | GPU notebooks with a weekly quota |
 | [Overleaf](https://www.overleaf.com/) | Free tier | Papers and reports in LaTeX |
+| [Learn LaTeX in 30 minutes](https://www.overleaf.com/learn/latex/Learn_LaTeX_in_30_minutes), Overleaf | Free | LaTeX, week 6 |
 | [ACL style files](https://github.com/acl-org/acl-style-files) | Free | The paper template |
 
 ## Mathematics and machine learning

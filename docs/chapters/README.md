@@ -16,7 +16,7 @@ One chapter per file. Chapters 0 to 3 explain the programme. Chapters 4 to 14 fo
 | 3 | [Gates and the portfolio](./03-gates-and-portfolio.md) | The four gates, what each one asks for and what happens if you fail |
 | 4 | [Phase 0: the first month](./04-learning-to-learn.md) | Weeks 1 to 4: the DataCamp track, Git and GitHub, Medium, and the reading plan that runs to week 10 |
 | 5 | [Using AI well](./05-using-ai.md) | Six sessions on AI as tutor, reader, coder and editor, and the rules we hold you to |
-| 6 | [Foundations and machine learning](./06-foundations.md) | Weeks 5 to 12: maths, three algorithms from scratch, seven DataCamp courses, two machine learning books, testing |
+| 6 | [Foundations and machine learning](./06-foundations.md) | Weeks 5 to 12: maths, three algorithms from scratch, seven DataCamp courses, two machine learning books, LaTeX, testing |
 | 7 | [Deep learning](./07-deep-learning.md) | Weeks 13 to 24: backpropagation, PyTorch, a small GPT, one reproduced result |
 | 8 | [The NLP core](./08-nlp-core.md) | Weeks 25 to 36: twelve topics from tokenisation to agents, with a lab each week |
 | 9 | [Reading papers](./09-reading-papers.md) | The three-pass method, the half-page summary, ten papers and how to reproduce one |
